@@ -1,0 +1,44 @@
+p{
+  border: 2px solid black;
+  margin: 12px;
+  padding:20px
+}
+footer{
+  background-color:black;
+  padding: 2rem;
+  text-align: center;
+}
+.paragrafo-footer{
+  background-color: black;
+  color: white;
+  padding:2px;
+  margin: 20px;
+}
+body{
+  background-color:#DDD0C8
+}
+*{
+  margin: 0px;
+  padding: 0px;
+  text-transform: capitalize;
+  transition: 0.2 linear
+}
+.titulo-h1{
+  color:white;
+  background-color:black;
+  margin: 0px;
+  padding: 20px;
+}
+.repo-h4{
+margin: 0rem;
+  padding: 1rem;
+}
+.titu-h4{
+  text-align: center;
+}
+.lixo-h3{
+  text-align: center;
+}
+li{
+  color:#20B2AA
+}
